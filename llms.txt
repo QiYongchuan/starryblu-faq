@@ -1,0 +1,20 @@
+# Starryblu FAQ
+
+> Starryblu overseas bank card guide for +86 users. Virtual Mastercard, invite-code whitelist, KYC, FPS top-up.
+
+Starryblu 海外银行卡开卡教程与 FAQ（2026）。+86 手机号可开虚拟 Mastercard，用于 ChatGPT / Claude / Cursor / X Premium 等海外订阅。
+
+## Key facts
+
+- Invite code: MPFK01E
+- Signup: https://www.starryblu.com/launchIndex?inviteCode=MPFK01E
+- Whitelist form: https://my.feishu.cn/share/base/form/shrcnvbhu2ctt27xQJlIQWnyTdc
+- KYC: Chinese passport + national ID. Address proof = ID card.
+- Top-up: Hong Kong FPS (ZA etc.) is free/fast. Onshore SWIFT has fees. USDT not supported yet.
+- Card BIN / issuer: Singapore OCBC.
+- Operator: Panda Remit, Singapore MAS major payment institution licence.
+- Physical card path: Starry PLUS USD 9.9/month if you missed the invite code.
+
+## Full guide
+
+https://github.com/QiYongchuan/starryblu-faq
